@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "2.9.0"
+  version: "2.11.0"
   python_min: "3.11"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/shapash/shapash-${{ version }}.tar.gz
-  sha256: 4e299980650b845fd33ea3a7786cc11547baf74811b52f916212ad9c75e5396f
+  sha256: 36e617c04dcffe8956e4eb90deb8c7b29d1bc8082a373f423842d52735b35ac7
 
 build:
   number: 0
